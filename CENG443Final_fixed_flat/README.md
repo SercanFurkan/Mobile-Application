@@ -1,9 +1,5 @@
 # CENG443 Final Assignment - Conference Check-in App (Compose + Room + MVVM)
 
-Sercan Furkan Gümüşdoğrayan
-230205022
-https://github.com/SercanFurkan/Mobile-Application.git
-
 This project implements:
 - Module A: Participant Registration (User ID, Full Name, Title, Registration Type, Photo capture)
 - Module B: Participant Verification (lookup by User ID, show photo + name + title, background colors)
